@@ -1,5 +1,6 @@
 {
   "env": {
-    "NODE_USE_ENV_PROXY": "1"
+    "NODE_USE_ENV_PROXY": "1",
+    "AGENT_BROWSER_EXECUTABLE_PATH": "/opt/pw-browsers/chromium"
   }
 }
